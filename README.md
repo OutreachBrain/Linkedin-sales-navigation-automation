@@ -6,38 +6,42 @@ You need a Sales Navigator account, an OpenAI API key, and this repo running on 
 
 ## Screenshots
 
-Add PNG files under `docs/screenshots/` using the names below. The images will show up here.
-
 ### Load the extension
 
-![Chrome extensions page with this extension loaded unpacked](docs/screenshots/01-load-extension.png)
+![Load the extension](<docs/screenshots/Load the extension.png>)
 
 ### Side panel connected to the API
 
-![Side panel showing API Connected](docs/screenshots/02-api-connected.png)
+![Side panel connected to the API](<docs/screenshots/side panel connected.png>)
+
+### Select filters on Sales Nav
+
+Set the Lead filters for the kind of people this campaign should qualify. The extension does not choose filters for you. It only reads the search you already built.
+
+![Select filters on Sales Nav](<docs/screenshots/Select filters on Sales Nav.png>)
 
 ### Define a campaign
 
-![Define form with campaign name and ICP](docs/screenshots/03-define.png)
+![Define a campaign](<docs/screenshots/define the campaign.png>)
 
 ### Test the first 20
 
-![Calibration list after testing the first 20 prospects](docs/screenshots/04-test.png)
+![Test the first 20](<docs/screenshots/Test the first 20.png>)
 
 ### Build the list
 
-![Build progress while qualification continues](docs/screenshots/05-build.png)
+![Build the list](<docs/screenshots/Build the list.png>)
 
 ### Export
 
-![Export CSV button with qualified count](docs/screenshots/06-export.png)
+![Export](<docs/screenshots/export.png>)
 
 ## What you need
 
 - [Node.js](https://nodejs.org/) 22 or newer
 - pnpm 12 (installed below with Corepack, which ships with Node)
 - Google Chrome
-- A LinkedIn Sales Navigator people search
+- A LinkedIn Sales Navigator Lead search, with filters selected for the campaign you are about to create
 - An [OpenAI API key](https://platform.openai.com/api-keys)
 
 ## Install
@@ -128,10 +132,10 @@ After you pull new code, run `corepack pnpm install` again. If the extension dis
 
 ## Use it
 
-1. In the same Chrome window, open a Sales Navigator **people** search. Leave that tab open. The extension reads the results on the page. It does not log in or run searches for you.
+1. In the same Chrome window, open Sales Navigator and start a **Lead** search. Select the filters for the campaign you will create (title, industry, headcount, geography, and the rest). Leave that results tab open. The extension reads whoever is on that search. It does not log in, set filters, or run the search for you.
 2. Open the side panel.
-3. **Define.** Enter a campaign name and what kind of prospect you want. Optional fields: target qualified count (default 500), minimum score (default 70), must-have notes, and exclusions. **Save** stores the campaign. **Test first 20** saves it and starts the sample.
-4. **Test first 20.** The extension works through 20 people on the search. Correct any decision you disagree with. When the sample finishes, click **Continue to build**.
+3. **Define.** Write the campaign so it matches those filters: campaign name, the prospect you want, must-have notes, and exclusions. Optional fields: target qualified count (default 500) and minimum score (default 70). **Save** stores the campaign. **Test first 20** saves it and starts the sample.
+4. **Test the first 20.** The extension works through 20 people on the filtered search. Correct any decision you disagree with. When the sample finishes, click **Continue to build**.
 5. **Build.** Qualification continues until the target count is reached or the search runs out. Use **Pause**, **Resume**, and **Stop** as needed. If the panel says it could not scroll, scroll the Sales Navigator results once yourself, then click **Resume**.
 6. **Export.** Click **Export CSV**. The file contains prospects that qualified and met the minimum score. The button stays disabled until at least one person is qualified.
 
