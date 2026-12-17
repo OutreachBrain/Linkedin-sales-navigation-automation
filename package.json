@@ -1,0 +1,14 @@
+{
+  "name": "personal-qualifier",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "corepack pnpm run --parallel dev:api dev:ext",
+    "dev:api": "corepack pnpm --filter @personal-qualifier/api dev",
+    "dev:ext": "corepack pnpm --filter @personal-qualifier/extension dev",
+    "build": "corepack pnpm run -r build",
+    "compile": "corepack pnpm run -r compile",
+    "test": "corepack pnpm --filter @personal-qualifier/api test"
+  },
+  "packageManager": "pnpm@12.9.1"
+}

@@ -1,0 +1,6 @@
+packages:
+  - extension
+  - api
+
+allowBuilds:
+  esbuild: true

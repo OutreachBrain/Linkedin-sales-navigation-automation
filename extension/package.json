@@ -1,0 +1,31 @@
+{
+  "name": "@personal-qualifier/extension",
+  "description": "AI Prospect Qualifier by OutreachBrain — Sales Navigator qualification Chrome extension",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "compile": "tsc --noEmit",
+    "test": "tsx --test 'lib/**/*.test.ts' 'lib/*.test.ts'",
+    "postinstall": "wxt prepare"
+  },
+  "dependencies": {
+    "idb": "^8.0.2",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@types/chrome": "^0.0.323",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@wxt-dev/module-react": "^1.1.5",
+    "linkedom": "^0.18.13",
+    "tailwindcss": "^4.1.7",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "wxt": "^0.21.3"
+  }
+}

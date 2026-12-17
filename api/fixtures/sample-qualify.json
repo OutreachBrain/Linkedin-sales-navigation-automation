@@ -1,0 +1,13 @@
+{
+  "stage": "search_result",
+  "icp": "Founders or CEOs of US recruitment agencies with 2-50 employees.",
+  "exclusions": "internal recruiters, career coaches",
+  "prospect": {
+    "name": "John Morris",
+    "headline": "Senior Recruiter at Acme Staffing",
+    "title": "Senior Recruiter",
+    "company": "Acme Staffing",
+    "location": "Chicago, IL",
+    "profileUrl": "https://www.linkedin.com/in/example-john"
+  }
+}
